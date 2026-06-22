@@ -1,0 +1,10 @@
+
+
+Install :
+
+		flask
+		bcrypt
+
+Install:
+
+	pip install -r requirements.txt
